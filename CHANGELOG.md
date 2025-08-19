@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Configurable filter system with strategy pattern
 - Built-in filters: VendorFilter, NamespaceFilter, PathFilter, ClassFilter
 - Symfony bundle integration with configuration
+- Comprehensive test suite with unit and functional tests
 
 ### Changed
 - N/A
