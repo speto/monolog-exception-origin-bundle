@@ -22,10 +22,4 @@
             <directory>src</directory>
         </include>
     </source>
-    <coverage>
-        <report>
-            <html outputDirectory="var/coverage/html"/>
-            <clover outputFile="var/coverage/clover.xml"/>
-        </report>
-    </coverage>
 </phpunit>

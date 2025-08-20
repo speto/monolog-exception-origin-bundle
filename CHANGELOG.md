@@ -10,7 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial project structure
 - Development tools: PHPUnit, ECS, PHPStan
-- GitHub Actions CI/CD pipeline
+- GitHub Actions CI/CD pipeline with Codecov integration
+- Code coverage generation scripts in composer.json
 - Core bundle implementation with ExceptionOriginProcessor
 - Configurable filter system with strategy pattern
 - Built-in filters: VendorFilter, NamespaceFilter, PathFilter, ClassFilter
